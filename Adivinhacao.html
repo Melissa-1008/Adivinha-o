@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogo da Adivinhação</title>
+  <link rel="stylesheet" href="Adivinhacao.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Jogo da Adivinhação</h1>
+    <p>Adivinhe o número entre <strong>0</strong> e <strong>10</strong></p>
+
+    <input type="number" id="userInput" min="0" max="10" placeholder="Digite um número">
+    <button onclick="verificarChute()">Tentar</button>
+
+    <p id="mensagem"></p>
+    <p id="tentativas"></p>
+  </div>
+
+  <script src="Adivinhacao.js"></script>
+</body>
+</html>
